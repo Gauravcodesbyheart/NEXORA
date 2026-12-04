@@ -1,0 +1,7 @@
+Customer code,Contact name,Company,Email,Phone,Segment,Industry,City,Lifetime value (INR),Outstanding (INR),Status
+CUST-501,Rajeshwari Iyer,Bharat Heavy Logistics Ltd. (Demo),riyer@bhl-demo.in,+91 80 4455 9001,Enterprise,Logistics & Fleet,Bengaluru,2850000,340000,Active
+CUST-502,Siddharth Malhotra,Eastern Precision Steel Corp (Demo),smalhotra@epsc-demo.in,+91 33 2289 4100,Strategic,Industrial Manufacturing,Kolkata,4120000,520000,Active
+CUST-503,Neha Kapoor,MedVista Diagnostics Chain (Demo),neha@medvista-demo.in,+91 11 4100 7722,Mid-Market,Healthcare,New Delhi,1490000,0,Active
+CUST-504,Arjun Menon,Kaveri FinServe Holdings (Demo),amenon@kaverifin-demo.in,+91 44 2811 6500,Enterprise,Financial Services,Chennai,1960000,185000,Active
+CUST-505,Tanvi Kulkarni,Sahyadri Agritech Exports (Demo),tanvi@sahyadri-demo.in,+91 20 2553 9100,SMB,Agri Supply Chain,Pune,680000,95000,At Risk
+CUST-506,Vikram Sethi,MetroMart Superstores India (Demo),vsethi@metromart-demo.in,+91 22 6789 1200,Enterprise,Retail,Mumbai,5400000,210000,Active
