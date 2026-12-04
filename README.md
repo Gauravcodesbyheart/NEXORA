@@ -1,10 +1,22 @@
 # NEXORA
+
+
+## Live deployment (verified)
+
+| | |
+|---|---|
+| Web application | https://nexora-web-oqs9.onrender.com/login |
+| API health check | https://nexora-api-r886.onrender.com/api/health |
+| API base used by the app | https://nexora-api-r886.onrender.com/api/v1 |
+| Database | MongoDB Atlas (free M0 tier), database nexora_erp |
+| Demo sign-in | admin@nexora.io / Nexora@2026 |
+
 ### The All-in-One Business Operating System.
 
 NEXORA is a multi-tenant, AI-powered Cloud Enterprise Resource Planning (ERP) and Business Management SaaS platform built on the **MERN Stack** (MongoDB, Express.js, React.js + Vite + Tailwind CSS, Node.js).
 
 - **Project Team**: **DDG Synergy**
-  - **Gaurav Singh** (Roll No: `12500123071`) — *Team Leader*
+  - **Gaurav Singh** (Roll No: `12500123071`) â€” *Team Leader*
   - **Devjoyti Ball** (Roll No: `12500123067`)
   - **Deepmanshu Raj** (Roll No: `12500123066`)
 - **Project Supervisor**: **Mrs. Puja Chakraborty** (Assistant Professor, Department of CSE, Bengal College of Engineering & Technology, Durgapur)
@@ -13,7 +25,7 @@ NEXORA is a multi-tenant, AI-powered Cloud Enterprise Resource Planning (ERP) an
 
 ## Key Highlights & Implemented Capabilities
 
-1. **Official NEXORA Brand Identity**: Preserves the exact uploaded blue-and-purple gradient NEXORA logo across light/dark headers, login/register screens, favicons, and compact sidebars — with **zero emojis** anywhere in the application.
+1. **Official NEXORA Brand Identity**: Preserves the exact uploaded blue-and-purple gradient NEXORA logo across light/dark headers, login/register screens, favicons, and compact sidebars â€” with **zero emojis** anywhere in the application.
 2. **Public Marketing Website (16 Routes)**: Home, About, Features, ERP Modules, NEXORA AI, Industry Solutions, Integrations, Pricing, Contact, Documentation, FAQ, Login, Register, Forgot Password, Privacy Policy, and Terms & Conditions.
 3. **14 Complete ERP Modules (Live MongoDB CRUD)**:
    - Executive Dashboard (KPIs, Recharts cash-flow & expense charts, customizable widgets, department filter, PDF & Excel export)
