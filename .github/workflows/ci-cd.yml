@@ -1,0 +1,29 @@
+name: NEXORA Enterprise CI/CD Pipeline
+
+on:
+  push:
+    branches: [main, staging]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install & Audit Backend Dependencies
+        working-directory: ./server
+        run: npm install
+
+      - name: Install & Build Frontend Production Bundle
+        working-directory: ./client
+        run: |
+          npm install
+          npm run build
